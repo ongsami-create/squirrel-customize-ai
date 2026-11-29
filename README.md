@@ -1,2 +1,5 @@
-# squirrel-customize-ai
-Squirrel Customize AI 家具写实渲染｜公开使用入口 · 正在接入云端服务
+# Squirrel Customize AI
+
+家具写实渲染工作台的公开入口。云端服务正在接入，当前尚未开放上传与渲染。服务上线后，本页将提供「打开工作台」链接。
+
+请勿在 GitHub Issues 上传客户图片或填写密钥。
